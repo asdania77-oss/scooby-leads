@@ -54,3 +54,20 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   OpenStreetMap, filter nomor telepon, tombol telepon/WhatsApp/salin/peta,
   status sudah dihubungi + catatan tersimpan, ekspor CSV/TXT ke Downloads,
   bagikan hasil, pesan penawaran siap salin, auto-cek update.
+
+### v1.1.0
+- Model/kategori jauh lebih banyak: 12 kelompok, 77 model (Kuliner,
+  Penginapan & Wisata, Kesehatan, Kecantikan, Otomotif, Toko & Retail,
+  Jasa, Pendidikan, Olahraga & Hiburan, Peternakan/Pertanian/Perikanan,
+  UMKM & Produsen Lokal, Semua Usaha), chip berkelompok bisa scroll,
+  kata kunci bebas tetap. Tiap model memetakan ke banyak tag OSM.
+- Hasil jauh lebih banyak: node+way+relation, batas 2.000, tampil
+  bertahap 50 per halaman + tombol Muat Lebih Banyak, dedupe, urut
+  WhatsApp/telepon dulu lalu nama. Radius 5/10/20/40/60/100 km +
+  ketik manual. Kota/daerah lebih toleran.
+- Filter hasil Semua / Ada Telepon / Ada WhatsApp / Belum Ada Website /
+  Sudah Ada Website + sakelar hanya ada nomor telepon.
+- Export CSV/TXT/Bagikan/Pesan Penawaran mencakup semua hasil sesuai
+  filter aktif, jumlahnya disebut.
+- Semua tombol lebih kecil, proporsional, profesional: tinggi/padding
+  ramping konsisten, sudut membulat seragam, tetap mudah diketuk.
