@@ -43,7 +43,12 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   dari hasil; istilah menyesuaikan kategori (kuliner menu/pesanan,
   penginapan kamar/reservasi, laundry antar jemput, kesehatan/kecantikan
   booking jadwal, toko produk/pesanan, jasa layanan/permintaan).
-  Tanpa harga, tanpa janji deadline. Template ikut di export TXT.
+  Ada keterangan teknologi diutamakan bahasa Rust (teknologi lain
+  menyesuaikan kebutuhan, hasil cepat, stabil, dan ringan), harga
+  mulai Rp250.000 (bisa lebih mahal bila ada
+  fitur penyesuaian tambahan), harga bisa nego menyesuaikan kebutuhan
+  dan budget, dan bisa custom logo/foto/isian/kata-kata sendiri.
+  Tanpa janji deadline. Template ikut di export TXT.
 - Auto-cek update repo `asdania77-oss/scooby-leads` + tombol CEK UPDATE;
   popup Download & Install hanya bila ada versi lebih baru.
 - Mobile-first, tombol besar, status bar (baterai/sinyal/jam) tidak tertutup.
@@ -98,3 +103,17 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   layanan/booking jadwal, toko produk/pesanan, jasa layanan/permintaan,
   wisata paket/reservasi, bengkel booking servis, rental booking sewa,
   pendidikan program/pendaftaran; tanpa kategori = istilah global.
+
+### v1.1.2
+- Template pesan penawaran (Lengkap dan Singkat) ditambah bagian
+  *Teknologi*: diutamakan memakai bahasa Rust, bahasa/teknologi lain
+  menyesuaikan kebutuhan, supaya hasilnya cepat, stabil, dan ringan.
+- Ditambah juga bagian *Harga & custom*: harga mulai Rp250.000, bisa lebih mahal bila ada
+  fitur penyesuaian tambahan dari klien; harga masih bisa nego,
+  dibicarakan menyesuaikan kebutuhan dan budget usaha; tampilan bisa
+  custom pakai logo sendiri, foto sendiri, isian dan kata-kata
+  sendiri, warna serta layanan disesuaikan usaha pemilik.
+- Konsisten di tombol WhatsApp per hasil, Pesan Penawaran Siap Salin,
+  dan export TXT/Bagikan. Istilah otomatis per kategori, nama usaha/
+  kategori/kota otomatis, contoh gratis tanpa kewajiban tetap.
+  Tanpa janji deadline.
