@@ -36,7 +36,14 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   penawaran terisi), Salin Nomor, Buka Peta.
 - Tandai "Sudah dihubungi" + catatan per tempat, tersimpan otomatis.
 - Ekspor CSV & TXT ke folder Downloads, dan Bagikan hasil.
-- Pesan penawaran siap salin (tanpa harga).
+- Pesan penawaran WhatsApp GLOBAL semua jenis usaha, 2 varian
+  (Lengkap / Singkat, pilihan tersimpan): detail website, aplikasi
+  Android native, cara kerja/sistem (offline & online), contoh tampilan
+  gratis tanpa kewajiban. Nama usaha, kategori, dan kota terisi otomatis
+  dari hasil; istilah menyesuaikan kategori (kuliner menu/pesanan,
+  penginapan kamar/reservasi, laundry antar jemput, kesehatan/kecantikan
+  booking jadwal, toko produk/pesanan, jasa layanan/permintaan).
+  Tanpa harga, tanpa janji deadline. Template ikut di export TXT.
 - Auto-cek update repo `asdania77-oss/scooby-leads` + tombol CEK UPDATE;
   popup Download & Install hanya bila ada versi lebih baru.
 - Mobile-first, tombol besar, status bar (baterai/sinyal/jam) tidak tertutup.
@@ -71,3 +78,23 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   filter aktif, jumlahnya disebut.
 - Semua tombol lebih kecil, proporsional, profesional: tinggi/padding
   ramping konsisten, sudut membulat seragam, tetap mudah diketuk.
+
+### v1.1.1
+- Format pesan penawaran WhatsApp jauh lebih lengkap & profesional,
+  GLOBAL untuk semua jenis usaha: salam + nama usaha otomatis,
+  perkenalan Duha dari DWDA DEV Lombok Timur, detail Website (browser
+  tanpa install, ditemukan di internet/Google, layanan/produk/menu/kamar
+  sesuai usaha, lokasi & jam buka, tombol masuk WhatsApp pemilik),
+  detail Aplikasi Android Native (diinstall seperti aplikasi biasa,
+  bukan website dibungkus, offline untuk lihat-lihat), Cara kerja/sistem
+  (buka → pilih → isi form → WhatsApp pemilik → konfirmasi; pilihan
+  offline/online server), contoh tampilan gratis tanpa kewajiban,
+  penutup terima kasih. Tanpa harga, tanpa janji deadline.
+- 2 varian template: Lengkap dan Singkat (pilihan di aplikasi,
+  tersimpan), konsisten di tombol WhatsApp per hasil, Pesan Penawaran
+  Siap Salin (bisa salin kedua versi), dan export TXT/Bagikan.
+- Istilah otomatis per kategori hasil: kuliner menu/pesanan, penginapan
+  kamar/reservasi, laundry layanan/antar jemput, kesehatan/kecantikan
+  layanan/booking jadwal, toko produk/pesanan, jasa layanan/permintaan,
+  wisata paket/reservasi, bengkel booking servis, rental booking sewa,
+  pendidikan program/pendaftaran; tanpa kategori = istilah global.
