@@ -48,6 +48,11 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   mulai Rp250.000 (bisa lebih mahal bila ada
   fitur penyesuaian tambahan), harga bisa nego menyesuaikan kebutuhan
   dan budget, dan bisa custom logo/foto/isian/kata-kata sendiri.
+  Sistem tidak harus hanya melalui WhatsApp: pesanan/reservasi/booking
+  bisa masuk WhatsApp pemilik, dikelola lewat panel admin, atau cara
+  lain sesuai kebutuhan klien. Ada URL portofolio
+  https://asdania77-oss.github.io/portfolio/ untuk melihat-lihat
+  contoh proyek dan keterangan harga.
   Tanpa janji deadline. Template ikut di export TXT.
 - Auto-cek update repo `asdania77-oss/scooby-leads` + tombol CEK UPDATE;
   popup Download & Install hanya bila ada versi lebih baru.
@@ -117,3 +122,18 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   dan export TXT/Bagikan. Istilah otomatis per kategori, nama usaha/
   kategori/kota otomatis, contoh gratis tanpa kewajiban tetap.
   Tanpa janji deadline.
+
+### v1.1.3
+- Template pesan penawaran (Lengkap dan Singkat) kini menegaskan sistem
+  tidak harus hanya melalui WhatsApp: pesanan/reservasi/booking bisa
+  masuk ke WhatsApp pemilik, dikelola lewat panel admin, atau cara
+  lain sesuai kebutuhan klien. Wording website, aplikasi, dan cara
+  kerja disesuaikan, tidak dikunci hanya WhatsApp.
+- Ditambah URL portofolio https://asdania77-oss.github.io/portfolio/
+  untuk dikunjungi melihat-lihat contoh proyek dan mengetahui
+  keterangan harga.
+- Konsisten di tombol WhatsApp per hasil, Pesan Penawaran Siap Salin,
+  dan export TXT/Bagikan. Detail website/aplikasi native/sistem
+  offline-online, teknologi Rust cepat stabil ringan, harga mulai
+  Rp250.000 bisa nego, custom logo/foto/isi/kata sendiri, contoh
+  gratis tanpa kewajiban tetap. Tanpa janji deadline.
