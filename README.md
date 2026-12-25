@@ -35,6 +35,8 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
 - Tombol per tempat: Telepon, WhatsApp (langsung dengan pesan
   penawaran terisi), Salin Nomor, Buka Peta.
 - Tandai "Sudah dihubungi" + catatan per tempat, tersimpan otomatis.
+  Yang tertanda otomatis sembunyi dari daftar utama; tombol khusus
+  "SUDAH DIHUBUNGI (n)" melihat semuanya dan bisa membatalkan tanda.
 - Ekspor CSV & TXT ke folder Downloads, dan Bagikan hasil.
 - Pesan penawaran WhatsApp GLOBAL semua jenis usaha, 2 varian
   (Lengkap / Singkat, pilihan tersimpan): detail website, aplikasi
@@ -55,7 +57,8 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   contoh proyek dan keterangan harga.
   Tanpa janji deadline. Template ikut di export TXT.
 - Auto-cek update repo `asdania77-oss/scooby-leads` + tombol CEK UPDATE;
-  popup Download & Install hanya bila ada versi lebih baru.
+  popup hanya bila ada versi lebih baru, lalu APK diunduh dan diinstall
+  langsung di dalam aplikasi (progres tampil), tanpa browser luar.
 - Mobile-first, tombol besar, status bar (baterai/sinyal/jam) tidak tertutup.
 
 ## Teknis
@@ -137,3 +140,27 @@ Data © kontributor OpenStreetMap, lisensi ODbL.
   offline-online, teknologi Rust cepat stabil ringan, harga mulai
   Rp250.000 bisa nego, custom logo/foto/isi/kata sendiri, contoh
   gratis tanpa kewajiban tetap. Tanpa janji deadline.
+
+### v1.1.4
+- Tempat yang diceklis "Sudah dihubungi" otomatis sembunyi dari daftar
+  utama, supaya fokus ke yang belum dihubungi. Jumlah yang disembunyikan
+  ditampilkan jujur di judul hasil dan status pencarian.
+- Tombol khusus "SUDAH DIHUBUNGI (n) — LIHAT" membuka daftar semua yang
+  tertanda sudah dihubungi; di sana kartu tetap bisa Telepon/WhatsApp/
+  Salin/Website/Peta, dan menghilangkan ceklis mengembalikannya ke daftar
+  utama. Tombol yang sama menjadi "KEMBALI KE HASIL UTAMA".
+- Tanda tersimpan persisten di perangkat (arsip sudah-dihubungi),
+  dikenali dari id OpenStreetMap, cadangan nama+telepon/alamat/koordinat,
+  jadi tetap ingat sesudah aplikasi ditutup dan pencarian ulang, termasuk
+  pencarian kategori/kota lain. Data lama yang dulu terceklis otomatis
+  masuk arsip.
+- Export CSV/TXT/Bagikan mengikuti daftar yang sedang tampil: di daftar
+  utama yang sudah dihubungi tidak ikut, di daftar khusus hanya yang
+  sudah dihubungi. Keterangan ini tampil di aplikasi.
+- Update kini di dalam aplikasi: cek release GitHub, popup hanya bila ada
+  versi lebih baru, tombol "Update Sekarang" mengunduh APK langsung di
+  dalam aplikasi dengan progres, lalu membuka installer Android dari
+  dalam aplikasi — tanpa membuka browser/GitHub. Izin install dari
+  sumber ini ditangani lewat pengaturan Android bila belum diberikan,
+  sesudah kembali unduhan ditawarkan dilanjutkan. Error unduhan tampil
+  jelas dengan tombol Coba Lagi. Tombol CEK UPDATE memakai alur sama.
